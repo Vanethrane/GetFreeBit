@@ -1,5 +1,27 @@
 [
   {
+    "slug": "anthropic-lattice-breakthrough-report-k-shaped-crypto-recovery-hodler-s-digest",
+    "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+    "description": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
+    "publishedAt": "2026-11-29",
+    "readingMinutes": 1,
+    "sourceUrl": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "sourceName": "Cointelegraph",
+    "body": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest"
+  },
+  {
+    "slug": "russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu",
+    "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+    "description": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
+    "publishedAt": "2026-11-29",
+    "readingMinutes": 1,
+    "sourceUrl": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+    "sourceName": "CoinDesk",
+    "body": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.\n\nSource: CoinDesk. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "e0ac46e2-1f8d-4b87-bf39-06f13643fa3e"
+  },
+  {
     "slug": "prediction-market-court-moves-will-take-some-time-state-of-crypto",
     "title": "Prediction market court moves will take some time: State of Crypto",
     "description": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
@@ -856,27 +878,5 @@
     "sourceName": "Decrypt",
     "body": "Braiins says an attacker exploited the unencrypted Stratum V1 protocol and internet route hijacking to impersonate mining pools, striking over 1,000 sites in a single second.\n\nSource: Decrypt. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
     "externalId": "https://decrypt.co/?p=383999"
-  },
-  {
-    "slug": "nvidia-to-pay-290-million-to-settle-long-running-crypto-mining-revenue-lawsuit",
-    "title": "Nvidia to Pay $290 Million to Settle Long-Running Crypto Mining Revenue Lawsuit",
-    "description": "The proposed cash settlement would resolve a shareholder suit alleging the chipmaker hid how much of its 2017-2018 gaming revenue came from crypto miners.",
-    "publishedAt": "2026-11-25",
-    "readingMinutes": 1,
-    "sourceUrl": "https://decrypt.co/383994/nvidia-290-million-settle-crypto-mining-disclosure-lawsuit",
-    "sourceName": "Decrypt",
-    "body": "The proposed cash settlement would resolve a shareholder suit alleging the chipmaker hid how much of its 2017-2018 gaming revenue came from crypto miners.\n\nSource: Decrypt. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://decrypt.co/?p=383994"
-  },
-  {
-    "slug": "ethereum-foundation-backs-keccak-256-to-counter-quantum-ai-threats",
-    "title": "Ethereum Foundation backs Keccak-256 to counter quantum, AI threats",
-    "description": "Ethlabs co-founder Julian Ma told Cointelegraph that AI poses a more immediate threat as Ethereum prepares for one of its biggest security overhauls since the Merge.",
-    "publishedAt": "2026-11-25",
-    "readingMinutes": 1,
-    "sourceUrl": "https://cointelegraph.com/news/ethereum-foundation-keccak-256-counter-quantum-ai-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "sourceName": "Cointelegraph",
-    "body": "Ethlabs co-founder Julian Ma told Cointelegraph that AI poses a more immediate threat as Ethereum prepares for one of its biggest security overhauls since the Merge.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://cointelegraph.com/news/ethereum-foundation-keccak-256-counter-quantum-ai-threats"
   }
 ]
