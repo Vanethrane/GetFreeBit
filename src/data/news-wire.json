@@ -1,5 +1,93 @@
 [
   {
+    "slug": "unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+    "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+    "description": "For a few hours — twice — the sky was falling on encryption. Turns out digital armageddon may not be immediate, but it's still likely imminent. How should that have been communicated?",
+    "publishedAt": "2026-12-06",
+    "readingMinutes": 1,
+    "sourceUrl": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+    "sourceName": "CoinDesk",
+    "body": "For a few hours — twice — the sky was falling on encryption. Turns out digital armageddon may not be immediate, but it's still likely imminent. How should that have been communicated?\n\nSource: CoinDesk. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "a957b49c-171b-47d3-a8e7-61009e95a70d"
+  },
+  {
+    "slug": "peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse",
+    "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+    "description": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
+    "publishedAt": "2026-12-06",
+    "readingMinutes": 1,
+    "sourceUrl": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+    "sourceName": "CoinDesk",
+    "body": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.\n\nSource: CoinDesk. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "c9e89829-5a54-49ca-82c9-765199695ee5"
+  },
+  {
+    "slug": "this-a16z-backed-project-says-it-can-shield-bitcoin-from-quantum-attacks-today-w",
+    "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+    "description": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
+    "publishedAt": "2026-12-06",
+    "readingMinutes": 1,
+    "sourceUrl": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+    "sourceName": "Decrypt",
+    "body": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.\n\nSource: Decrypt. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://decrypt.co/?p=384650"
+  },
+  {
+    "slug": "tornado-cash-users-told-to-calmly-withdraw-funds-as-ethereum-foundation-flags-bn",
+    "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+    "description": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+    "publishedAt": "2026-12-06",
+    "readingMinutes": 1,
+    "sourceUrl": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+    "sourceName": "Decrypt",
+    "body": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.\n\nSource: Decrypt. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://decrypt.co/?p=384656"
+  },
+  {
+    "slug": "france-s-defi-liability-proposal-could-leave-platforms-paying",
+    "title": "France’s DeFi liability proposal could leave platforms paying",
+    "description": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
+    "publishedAt": "2026-12-06",
+    "readingMinutes": 1,
+    "sourceUrl": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "sourceName": "Cointelegraph",
+    "body": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying"
+  },
+  {
+    "slug": "bitcoin-price-prediction-why-35-000-is-back-on-the-table-despite-7-rally",
+    "title": "Bitcoin Price Prediction: Why $35,000 Is Back on the Table Despite 7% Rally",
+    "description": "The post Bitcoin Price Prediction: Why $35,000 Is Back on the Table Despite 7% Rally appeared first on Coinpedia Fintech News Bitcoin rebounded to $46,675.94 on Sunday, up 7.4% in 24 hours, though it is still down…",
+    "publishedAt": "2026-12-06",
+    "readingMinutes": 1,
+    "sourceUrl": "https://coinpedia.org/news/bitcoin-price-prediction-why-35000-is-back-on-the-table-despite-7-rally/",
+    "sourceName": "Coinpedia",
+    "body": "The post Bitcoin Price Prediction: Why $35,000 Is Back on the Table Despite 7% Rally appeared first on Coinpedia Fintech News Bitcoin rebounded to $46,675.94 on Sunday, up 7.4% in 24 hours, though it is still down 21.1% over the past week. On Saturday, Bitcoin hit a low of $40,833, its closest approach yet in this bear market to a key on-chain level called the balanced price. That line now sits near $38,000, and in every &#8230;\n\nSource: Coinpedia. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://coinpedia.org/?p=593754"
+  },
+  {
+    "slug": "ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-opena",
+    "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+    "description": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+    "publishedAt": "2026-12-06",
+    "readingMinutes": 1,
+    "sourceUrl": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+    "sourceName": "Decrypt",
+    "body": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.\n\nSource: Decrypt. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://decrypt.co/?p=384652"
+  },
+  {
+    "slug": "xrp-news-today-analyst-still-sees-triple-digit-xrp-after-brutal-drop-to-0-65",
+    "title": "XRP News Today: Analyst Still Sees Triple-Digit XRP After Brutal Drop To $0.65",
+    "description": "The post XRP News Today: Analyst Still Sees Triple-Digit XRP After Brutal Drop To $0.65 appeared first on Coinpedia Fintech News XRP fell to around 65 cents this week, a level few long-time holders expected to see…",
+    "publishedAt": "2026-12-06",
+    "readingMinutes": 1,
+    "sourceUrl": "https://coinpedia.org/crypto-live-news/xrp-news-today-analyst-still-sees-triple-digit-xrp-after-brutal-drop-to-0-65/",
+    "sourceName": "Coinpedia",
+    "body": "The post XRP News Today: Analyst Still Sees Triple-Digit XRP After Brutal Drop To $0.65 appeared first on Coinpedia Fintech News XRP fell to around 65 cents this week, a level few long-time holders expected to see again, according to an analyst and popular XRP commentator. Zach Rector said on X that many in the community had expected XRP to reach at least $5 to $10 in 2025, but the token topped out at $3.66. He &#8230;\n\nSource: Coinpedia. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://coinpedia.org/?p=593750"
+  },
+  {
     "slug": "bitcoin-rebounds-to-44-600-as-openai-anthropic-downplay-encryption-threat",
     "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
     "description": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
@@ -790,93 +878,5 @@
     "sourceName": "Coinpedia",
     "body": "The post Why Are Bitcoin, Ethereum and XRP Prices Still Crashing Today? appeared first on Coinpedia Fintech News Bitcoin crashed to $52,006.71, down 11.5% in 24 hours and 12.6% over the past week. XRP fell 8.2% to $0.8407, BNB dropped 8.6% to $506.85 and Ethereum slipped 4.3% to $1,576.46. Bitcoin is now at its lowest level since August 2024. An Encryption Warning Sparked the Sell-Off The panic started after the US National Security &#8230;\n\nSource: Coinpedia. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
     "externalId": "https://coinpedia.org/?p=593566"
-  },
-  {
-    "slug": "cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-mar",
-    "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
-    "description": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
-    "publishedAt": "2026-12-03",
-    "readingMinutes": 1,
-    "sourceUrl": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
-    "sourceName": "CoinDesk",
-    "body": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.\n\nSource: CoinDesk. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "2a94ba9e-32d6-4c83-ac05-4156c3970bec"
-  },
-  {
-    "slug": "trump-media-reveals-bitcoin-loan-terms-as-sell-off-pressures-collateral",
-    "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-    "description": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
-    "publishedAt": "2026-12-03",
-    "readingMinutes": 1,
-    "sourceUrl": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "sourceName": "Cointelegraph",
-    "body": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12"
-  },
-  {
-    "slug": "here-s-what-happened-in-crypto-today",
-    "title": "Here’s what happened in crypto today",
-    "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "publishedAt": "2026-12-02",
-    "readingMinutes": 1,
-    "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "sourceName": "Cointelegraph",
-    "body": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://cointelegraph.com/news/what-happened-in-crypto-today"
-  },
-  {
-    "slug": "bitcoin-may-stay-in-60k-90k-range-until-inflation-eases-coinshares",
-    "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
-    "description": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
-    "publishedAt": "2026-12-02",
-    "readingMinutes": 1,
-    "sourceUrl": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "sourceName": "Cointelegraph",
-    "body": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares"
-  },
-  {
-    "slug": "brazil-probes-former-economy-minister-over-alleged-crypto-ponzi-scheme-report",
-    "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
-    "description": "Former Economy Minister Paulo Guedes advised OnilX, a crypto investment firm under federal investigation for suspected fraud and money laundering.",
-    "publishedAt": "2026-12-02",
-    "readingMinutes": 1,
-    "sourceUrl": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "sourceName": "Cointelegraph",
-    "body": "Former Economy Minister Paulo Guedes advised OnilX, a crypto investment firm under federal investigation for suspected fraud and money laundering.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report"
-  },
-  {
-    "slug": "the-record-bitcoin-etf-exodus-isn-t-entirely-what-it-looks-like-analysts-say",
-    "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-    "description": "Glassnode and Bitfinex each estimate that roughly 40% of the record ETF outflows reflects hedge funds unwinding a market-neutral “basis trade”—mechanical deleveraging, not a bearish bet on Bitcoin.",
-    "publishedAt": "2026-12-02",
-    "readingMinutes": 1,
-    "sourceUrl": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-    "sourceName": "Decrypt",
-    "body": "Glassnode and Bitfinex each estimate that roughly 40% of the record ETF outflows reflects hedge funds unwinding a market-neutral “basis trade”—mechanical deleveraging, not a bearish bet on Bitcoin.\n\nSource: Decrypt. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://decrypt.co/?p=384446"
-  },
-  {
-    "slug": "xrp-ledger-tokenization-growth-8211-xrpl-s-30-day-rwa-transfer-volume-rockets-ne",
-    "title": "XRP Ledger Tokenization Growth &#8211; XRPL’s 30 Day RWA Transfer Volume Rockets Nearly 10,000%",
-    "description": "The post XRP Ledger Tokenization Growth &#8211; XRPL’s 30 Day RWA Transfer Volume Rockets Nearly 10,000% appeared first on Coinpedia Fintech News Amid the extreme fear of further cryptocurrency selloff, the XRP Ledger…",
-    "publishedAt": "2026-12-02",
-    "readingMinutes": 1,
-    "sourceUrl": "https://coinpedia.org/news/xrp-ledger-tokenization-growth-xrpls-30-day-rwa-transfer-volume-rockets-nearly-10000/",
-    "sourceName": "Coinpedia",
-    "body": "The post XRP Ledger Tokenization Growth &#8211; XRPL’s 30 Day RWA Transfer Volume Rockets Nearly 10,000% appeared first on Coinpedia Fintech News Amid the extreme fear of further cryptocurrency selloff, the XRP Ledger (XRPL) has experienced explosive growth in real-world assets (RWA) tokenization over the past 30 days.&#160; On December 2, 2026, XRP Ledger had a reported RWA 30D transfer volume of $2.3 billion, up 9,570% from November 2, according to data CoinPedia analyzed from RWA.xyz.&#160; Source: &#8230;\n\nSource: Coinpedia. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://coinpedia.org/?p=593383"
-  },
-  {
-    "slug": "why-coinbase-took-its-stablecoin-rewards-case-to-the-fed",
-    "title": "Why Coinbase took its stablecoin rewards case to the Fed",
-    "description": "Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes.",
-    "publishedAt": "2026-12-02",
-    "readingMinutes": 1,
-    "sourceUrl": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "sourceName": "Cointelegraph",
-    "body": "Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed"
   }
 ]
