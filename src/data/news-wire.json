@@ -1,5 +1,16 @@
 [
   {
+    "slug": "hylo-offers-10-bounty-to-recover-funds-after-9-86m-solana-exploit",
+    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+    "description": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
+    "publishedAt": "2026-12-13",
+    "readingMinutes": 1,
+    "sourceUrl": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "sourceName": "Cointelegraph",
+    "body": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit"
+  },
+  {
     "slug": "bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exi",
     "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
     "description": "Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing an estimated 33,000 bitcoin before discontinuing service.",
@@ -867,16 +878,5 @@
     "sourceName": "CoinDesk",
     "body": "The retailer sold $328.7 million of bitcoin and settled the rest of its holdings through options transactions, ending a $500 million crypto investment.\n\nSource: CoinDesk. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
     "externalId": "97e17c9c-871b-4a12-9352-9b4446e643c6"
-  },
-  {
-    "slug": "can-you-shut-up-already-crypto-world-turns-on-cloudflare-s-serial-vagueposter-ov",
-    "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-    "description": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim.",
-    "publishedAt": "2026-12-08",
-    "readingMinutes": 1,
-    "sourceUrl": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
-    "sourceName": "Decrypt",
-    "body": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim.\n\nSource: Decrypt. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://decrypt.co/?p=384853"
   }
 ]
