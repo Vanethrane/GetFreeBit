@@ -1,5 +1,27 @@
 [
   {
+    "slug": "sec-staff-says-certain-defi-lending-activities-don-t-require-registration",
+    "title": "SEC staff says certain DeFi lending activities don’t require registration",
+    "description": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+    "publishedAt": "2026-12-17",
+    "readingMinutes": 1,
+    "sourceUrl": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "sourceName": "Cointelegraph",
+    "body": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration"
+  },
+  {
+    "slug": "robinhood-joins-crypto-firms-seeking-us-national-bank-charters",
+    "title": "Robinhood joins crypto firms seeking US national bank charters",
+    "description": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+    "publishedAt": "2026-12-16",
+    "readingMinutes": 1,
+    "sourceUrl": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "sourceName": "Cointelegraph",
+    "body": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters"
+  },
+  {
     "slug": "here-s-what-happened-in-crypto-today",
     "title": "Here’s what happened in crypto today",
     "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -856,27 +878,5 @@
     "sourceName": "CoinDesk",
     "body": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade.\n\nSource: CoinDesk. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
     "externalId": "546a9920-2210-4fec-bca6-ee37dfa08ccf"
-  },
-  {
-    "slug": "what-are-hash-based-signatures-crypto-s-back-to-basics-quantum-fix",
-    "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-    "description": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
-    "publishedAt": "2026-12-13",
-    "readingMinutes": 1,
-    "sourceUrl": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-    "sourceName": "Decrypt",
-    "body": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.\n\nSource: Decrypt. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://decrypt.co/?p=385035"
-  },
-  {
-    "slug": "australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20",
-    "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-    "description": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
-    "publishedAt": "2026-12-13",
-    "readingMinutes": 1,
-    "sourceUrl": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "sourceName": "Cointelegraph",
-    "body": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20"
   }
 ]
