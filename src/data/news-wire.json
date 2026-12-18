@@ -1,5 +1,71 @@
 [
   {
+    "slug": "binance-restricts-kucoin-transactions-following-eu-sanctions",
+    "title": "Binance restricts KuCoin transactions following EU sanctions",
+    "description": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
+    "publishedAt": "2026-12-18",
+    "readingMinutes": 1,
+    "sourceUrl": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "sourceName": "Cointelegraph",
+    "body": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions"
+  },
+  {
+    "slug": "crypto-thefts-topped-a-record-10-billion-in-2026-with-north-korea-behind-most-of",
+    "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+    "description": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
+    "publishedAt": "2026-12-18",
+    "readingMinutes": 1,
+    "sourceUrl": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+    "sourceName": "Decrypt",
+    "body": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.\n\nSource: Decrypt. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://decrypt.co/?p=385400"
+  },
+  {
+    "slug": "texas-adopts-new-power-grid-fees-for-bitcoin-miners-ai-data-centers",
+    "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+    "description": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
+    "publishedAt": "2026-12-18",
+    "readingMinutes": 1,
+    "sourceUrl": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "sourceName": "Cointelegraph",
+    "body": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers"
+  },
+  {
+    "slug": "french-parliament-passes-2027-budget-without-stablecoin-swap-tax",
+    "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+    "description": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
+    "publishedAt": "2026-12-18",
+    "readingMinutes": 1,
+    "sourceUrl": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "sourceName": "Cointelegraph",
+    "body": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations"
+  },
+  {
+    "slug": "sec-staff-grants-relief-for-bullish-equiniti-stock-tokenization",
+    "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+    "description": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
+    "publishedAt": "2026-12-18",
+    "readingMinutes": 1,
+    "sourceUrl": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "sourceName": "Cointelegraph",
+    "body": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization"
+  },
+  {
+    "slug": "13-years-ago-a-bitcoin-meme-was-born-who-is-still-hodling",
+    "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+    "description": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
+    "publishedAt": "2026-12-18",
+    "readingMinutes": 1,
+    "sourceUrl": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+    "sourceName": "Decrypt",
+    "body": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.\n\nSource: Decrypt. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://decrypt.co/?p=385392"
+  },
+  {
     "slug": "bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shar",
     "title": "Bullish, Equiniti get SEC no-action relief to bridge traditional and digital shares",
     "description": "The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership rights.",
@@ -812,71 +878,5 @@
     "sourceName": "Decrypt",
     "body": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.\n\nSource: Decrypt. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
     "externalId": "https://decrypt.co/?p=385258"
-  },
-  {
-    "slug": "drift-foundation-says-recovery-efforts-will-continue-despite-velocity-closure",
-    "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-    "description": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
-    "publishedAt": "2026-12-16",
-    "readingMinutes": 1,
-    "sourceUrl": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "sourceName": "Cointelegraph",
-    "body": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity"
-  },
-  {
-    "slug": "cathie-wood-buys-the-dip-again-ark-adds-16m-of-coinbase-and-circle-at-one-year-l",
-    "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-    "description": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.",
-    "publishedAt": "2026-12-16",
-    "readingMinutes": 1,
-    "sourceUrl": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-    "sourceName": "Decrypt",
-    "body": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.\n\nSource: Decrypt. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://decrypt.co/?p=385253"
-  },
-  {
-    "slug": "gemini-seeks-50m-debt-raise-flags-potential-bitcoin-sales",
-    "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-    "description": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
-    "publishedAt": "2026-12-16",
-    "readingMinutes": 1,
-    "sourceUrl": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "sourceName": "Cointelegraph",
-    "body": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales"
-  },
-  {
-    "slug": "u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
-    "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
-    "description": "The Ohio Democrat will run the Senate Agriculture Committee, which will play a major role in overseeing the CFTC's crypto and prediction market efforts.",
-    "publishedAt": "2026-12-16",
-    "readingMinutes": 1,
-    "sourceUrl": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
-    "sourceName": "CoinDesk",
-    "body": "The Ohio Democrat will run the Senate Agriculture Committee, which will play a major role in overseeing the CFTC's crypto and prediction market efforts.\n\nSource: CoinDesk. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "07f18be8-afe5-467a-bf9d-22f8ea253e03"
-  },
-  {
-    "slug": "for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
-    "title": "For the first time in three years, bitcoin is falling harder than other coins",
-    "description": "Quantum-computing fears and rising rates have hit every major token, but bitcoin has fallen hardest. Since at least mid-2024, that hasn’t happened in a sharp downturn.",
-    "publishedAt": "2026-12-16",
-    "readingMinutes": 1,
-    "sourceUrl": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
-    "sourceName": "CoinDesk",
-    "body": "Quantum-computing fears and rising rates have hit every major token, but bitcoin has fallen hardest. Since at least mid-2024, that hasn’t happened in a sharp downturn.\n\nSource: CoinDesk. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "9b162350-6485-457e-a966-1ce2bab95b95"
-  },
-  {
-    "slug": "dutch-senate-passes-tax-reform-keeps-crypto-subject-to-unrealized-gains-tax",
-    "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-    "description": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.",
-    "publishedAt": "2026-12-16",
-    "readingMinutes": 1,
-    "sourceUrl": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "sourceName": "Cointelegraph",
-    "body": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax"
   }
 ]
