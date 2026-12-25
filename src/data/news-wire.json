@@ -1,5 +1,16 @@
 [
   {
+    "slug": "lido-operator-launchnodes-to-exit-ethereum-validators-following-security-breach",
+    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "description": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+    "publishedAt": "2026-12-25",
+    "readingMinutes": 1,
+    "sourceUrl": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "sourceName": "Cointelegraph",
+    "body": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
+  },
+  {
     "slug": "deepbook-protocol-price-prediction-2027-8211-2030-is-deep-a-good-investment",
     "title": "DeepBook Protocol Price Prediction 2027 &#8211; 2030: Is DEEP a Good Investment?",
     "description": "The post DeepBook Protocol Price Prediction 2027 &#8211; 2030: Is DEEP a Good Investment? appeared first on Coinpedia Fintech News Story Highlights The DEEP price today is . Price predictions for 2027 range from…",
@@ -867,16 +878,5 @@
     "sourceName": "Cointelegraph",
     "body": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
     "externalId": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission"
-  },
-  {
-    "slug": "crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
-    "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-    "description": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
-    "publishedAt": "2026-12-22",
-    "readingMinutes": 1,
-    "sourceUrl": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "sourceName": "Cointelegraph",
-    "body": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
   }
 ]
