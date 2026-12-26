@@ -1,5 +1,16 @@
 [
   {
+    "slug": "japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give",
+    "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+    "description": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyotomi Onsen, a hot-spring resort in…",
+    "publishedAt": "2026-12-26",
+    "readingMinutes": 1,
+    "sourceUrl": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+    "sourceName": "CoinDesk",
+    "body": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyotomi Onsen, a hot-spring resort in northern Hokkaido.\n\nSource: CoinDesk. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "d8b1c4c3-3d6d-4744-8a28-02bd882f4926"
+  },
+  {
     "slug": "lido-operator-launchnodes-to-exit-ethereum-validators-following-security-breach",
     "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
     "description": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
@@ -867,16 +878,5 @@
     "sourceName": "CoinDesk",
     "body": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher.\n\nSource: CoinDesk. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
     "externalId": "85070856-ec89-4535-9244-177a3247cbae"
-  },
-  {
-    "slug": "us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
-    "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-    "description": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
-    "publishedAt": "2026-12-23",
-    "readingMinutes": 1,
-    "sourceUrl": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "sourceName": "Cointelegraph",
-    "body": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission"
   }
 ]
