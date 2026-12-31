@@ -1,5 +1,38 @@
 [
   {
+    "slug": "us-agencies-name-cryptographic-algorithms-at-risk-from-ai-advances",
+    "title": "US agencies name cryptographic algorithms at risk from AI advances",
+    "description": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
+    "publishedAt": "2026-12-30",
+    "readingMinutes": 1,
+    "sourceUrl": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "sourceName": "Cointelegraph",
+    "body": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances"
+  },
+  {
+    "slug": "bnb-chain-leads-blockchain-tokenization-in-2026-as-ethereum-bleeds",
+    "title": "BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds",
+    "description": "The post BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds appeared first on Coinpedia Fintech News As real-world asset (RWA) tokenization gained momentum in 2026, driven by regulatory clarity, BNB…",
+    "publishedAt": "2026-12-30",
+    "readingMinutes": 1,
+    "sourceUrl": "https://coinpedia.org/news/bnb-chain-leads-blockchain-tokenization-in-2026-as-ethereum-bleeds/",
+    "sourceName": "Coinpedia",
+    "body": "The post BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds appeared first on Coinpedia Fintech News As real-world asset (RWA) tokenization gained momentum in 2026, driven by regulatory clarity, BNB Chain led other top blockchains in net inflows. As of December 30, 2026, BNB Chain had seen $4.7 billion in net inflows year-to-date (YTD). At the time of reporting, the Binance-backed blockchain had around $6.7 billion in total tokenized assets excluding &#8230;\n\nSource: Coinpedia. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://coinpedia.org/?p=597261"
+  },
+  {
+    "slug": "here-s-what-happened-in-crypto-today",
+    "title": "Here’s what happened in crypto today",
+    "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "publishedAt": "2026-12-30",
+    "readingMinutes": 1,
+    "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "sourceName": "Cointelegraph",
+    "body": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
+    "externalId": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+  },
+  {
     "slug": "rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-u",
     "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
     "description": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal.",
@@ -845,38 +878,5 @@
     "sourceName": "CoinDesk",
     "body": "Zcash's ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday's U.S. strike on Cuba. Bitcoin rose 1% to just under $49,200, while XRP slid more than 2%.\n\nSource: CoinDesk. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
     "externalId": "2201d976-84cb-40f1-98d4-ee1f01228158"
-  },
-  {
-    "slug": "coinbase-hacker-began-prepping-19-months-before-attack-bitok",
-    "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
-    "description": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
-    "publishedAt": "2026-12-29",
-    "readingMinutes": 1,
-    "sourceUrl": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "sourceName": "Cointelegraph",
-    "body": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.\n\nSource: Cointelegraph. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack"
-  },
-  {
-    "slug": "bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
-    "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
-    "description": "Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions.",
-    "publishedAt": "2026-12-29",
-    "readingMinutes": 1,
-    "sourceUrl": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
-    "sourceName": "CoinDesk",
-    "body": "Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions.\n\nSource: CoinDesk. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "727e7325-223c-467d-a8dd-a68d4d4b9f25"
-  },
-  {
-    "slug": "xrp-news-today-ripple-could-beat-its-2027-quantum-deadline-says-stuart-alderoty",
-    "title": "XRP News Today: Ripple Could Beat Its 2027 Quantum Deadline, Says Stuart Alderoty",
-    "description": "The post XRP News Today: Ripple Could Beat Its 2027 Quantum Deadline, Says Stuart Alderoty appeared first on Coinpedia Fintech News Stuart Alderoty, president of the National Cryptocurrency Association, says Ripple…",
-    "publishedAt": "2026-12-29",
-    "readingMinutes": 1,
-    "sourceUrl": "https://coinpedia.org/news/xrp-news-today-ripple-could-beat-its-2027-quantum-deadline-says-stuart-alderoty/",
-    "sourceName": "Coinpedia",
-    "body": "The post XRP News Today: Ripple Could Beat Its 2027 Quantum Deadline, Says Stuart Alderoty appeared first on Coinpedia Fintech News Stuart Alderoty, president of the National Cryptocurrency Association, says Ripple could make the XRP Ledger quantum-safe sooner than expected. He also expects the network to lead the industry on the issue in 2027. Ripple CEO Brad Garlinghouse recently made quantum safety a top priority for 2027, moving the target up from 2028. Faster Than 2027? &#8230;\n\nSource: Coinpedia. This is a wire summary for GetFreeBit readers - verify the original report before making custody, trading, or tax decisions. Not financial advice.",
-    "externalId": "https://coinpedia.org/?p=597030"
   }
 ]
